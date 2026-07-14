@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAGCRAFT | Bags for Every Journey</title>
+
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+
+<!--  NAVBAR  -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="#home">BAGCRAFT</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-3">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#newsletter">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <a href="#products" class="btn btn-warning rounded-pill px-3">
+            <i class="bi bi-bag me-1"></i> Cart (0)
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!--  HERO -->
+<header class="bg-dark text-white py-5" id="home">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="badge text-bg-warning rounded-pill px-3 py-2 mb-3">New Season Collection</span>
+        <h1 class="display-4 fw-bold mb-4">A Bag for Every Journey</h1>
+        <p class="lead text-white-50 mb-4">Backpacks, totes, duffels, and everyday carry — crafted from full-grain leather and durable canvas, made to last a lifetime.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#products" class="btn btn-warning btn-lg rounded-pill px-4">
+            <i class="bi bi-bag-heart me-2"></i>Shop Products
+          </a>
+          <a href="#categories" class="btn btn-outline-light btn-lg rounded-pill px-4">
+            <i class="bi bi-grid me-2"></i>View Collections
+          </a>
+        </div>
+        <div class="d-flex gap-4 mt-5">
+          <div>
+            <h3 class="fw-bold text-warning mb-0">50K+</h3>
+            <small class="text-white-50">Happy Customers</small>
+          </div>
+          <div>
+            <h3 class="fw-bold text-warning mb-0">4.9★</h3>
+            <small class="text-white-50">Average Rating</small>
+          </div>
+          <div>
+            <h3 class="fw-bold text-warning mb-0">10+ Yrs</h3>
+            <small class="text-white-50">Craftsmanship</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-lg">
+          <img src="https://images.pexels.com/photos/2433862/pexels-photo-2433862.jpeg?auto=compress&cs=tinysrgb&w=1200" class="object-fit-cover" alt="Leather bag collection">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!--FEATURES  -->
+<section class="py-5 bg-white border-bottom">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-truck fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-1">Free Shipping</h6>
+            <p class="small text-muted mb-0">On orders over $75</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-shield-check fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-1">Lifetime Warranty</h6>
+            <p class="small text-muted mb-0">Built to outlast trends</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-arrow-repeat fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-1">30-Day Returns</h6>
+            <p class="small text-muted mb-0">Hassle-free exchanges</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-lock fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-1">Secure Checkout</h6>
+            <p class="small text-muted mb-0">Encrypted & protected</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS  -->
+<section class="py-5 bg-light" id="products">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge text-bg-warning rounded-pill px-3 py-2 mb-2">THE COLLECTION</span>
+      <h2 class="fw-bold mt-2">Featured Bags</h2>
+      <p class="text-muted">Every style of carry, crafted for how you actually live.</p>
+    </div>
+
+    <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3">
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <span class="badge text-bg-warning position-absolute m-3">New</span>
+          <div class="ratio ratio-4x3">
+            <img src="https://images.pexels.com/photos/2433862/pexels-photo-2433862.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top object-fit-cover" alt="Leather Handbag">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Heritage Leather Handbag</h5>
+            <p class="card-text text-muted small">Full-grain leather with brass hardware and suede lining.</p>
+            <p class="text-warning mb-2">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold fs-5">$189.00</span>
+              <a href="#" class="btn btn-sm btn-outline-dark rounded-pill">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <span class="badge text-bg-dark position-absolute m-3">Bestseller</span>
+          <div class="ratio ratio-4x3">
+            <img src="https://images.pexels.com/photos/29359836/pexels-photo-29359836.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top object-fit-cover" alt="Tote Bag">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Minimalist Canvas Tote</h5>
+            <p class="card-text text-muted small">Roomy everyday tote with reinforced leather straps.</p>
+            <p class="text-warning mb-2">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold fs-5">$79.00</span>
+              <a href="#" class="btn btn-sm btn-outline-dark rounded-pill">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <span class="badge text-bg-warning position-absolute m-3">New</span>
+          <div class="ratio ratio-4x3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_2FCpYoNcgNPNNZ2V091_KpVjHvcTKQaIRuJ79NggwBdu4yllJYmfTYg&s=10" class="card-img-top object-fit-cover" alt="Backpack">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Voyager Travel Backpack</h5>
+            <p class="card-text text-muted small">Water-resistant shell with padded laptop compartment.</p>
+            <p class="text-warning mb-2">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold fs-5">$139.00</span>
+              <a href="#" class="btn btn-sm btn-outline-dark rounded-pill">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <span class="badge text-bg-danger position-absolute m-3">Sale</span>
+          <div class="ratio ratio-4x3">
+            <img src="https://images.pexels.com/photos/1058959/pexels-photo-1058959.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top object-fit-cover" alt="Duffel Bag">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Weekender Leather Duffel</h5>
+            <p class="card-text text-muted small">Spacious weekend bag with detachable shoulder strap.</p>
+            <p class="text-warning mb-2">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold fs-5">$219.00</span>
+              <a href="#" class="btn btn-sm btn-outline-dark rounded-pill">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <span class="badge text-bg-dark position-absolute m-3">Bestseller</span>
+          <div class="ratio ratio-4x3">
+            <img src="https://i.pinimg.com/736x/ec/2e/ae/ec2eae43b0bf1a27a4ff74952662e9c2.jpg" class="card-img-top object-fit-cover" alt="Sling Bag">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Crossbody Sling Bag</h5>
+            <p class="card-text text-muted small">Compact daily carry with adjustable strap and pockets.</p>
+            <p class="text-warning mb-2">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold fs-5">$95.00</span>
+              <a href="#" class="btn btn-sm btn-outline-dark rounded-pill">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <span class="badge text-bg-warning position-absolute m-3">New</span>
+          <div class="ratio ratio-4x3">
+            <img src="https://images.pexels.com/photos/4427712/pexels-photo-4427712.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top object-fit-cover" alt="Laptop Bag">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Executive Laptop Briefcase</h5>
+            <p class="card-text text-muted small">Structured leather briefcase fits up to 15" laptops.</p>
+            <p class="text-warning mb-2">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold fs-5">$249.00</span>
+              <a href="#" class="btn btn-sm btn-outline-dark rounded-pill">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--  CATEGORIES  -->
+<section class="py-5 bg-white" id="categories">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge text-bg-warning rounded-pill px-3 py-2 mb-2">BROWSE</span>
+      <h2 class="fw-bold mt-2">Shop by Category</h2>
+      <p class="text-muted">Every type of bag, all in one place.</p>
+    </div>
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-bag fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">Backpacks</h6>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-handbag fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">Handbags</h6>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-bag-check fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">Tote Bags</h6>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-suitcase fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">Duffel Bags</h6>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-bag-dash fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">Sling Bags</h6>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-briefcase fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">Laptop Bags</h6>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-backpack2 fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">School Bags</h6>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="#products" class="card text-decoration-none text-dark h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-bag-plus fs-2 text-warning"></i>
+            <h6 class="mt-3 mb-0">Clutches</h6>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  PROMO BANNER  -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="bg-dark text-white text-center p-5 rounded-4 shadow">
+      <span class="badge text-bg-warning rounded-pill px-3 py-2 mb-2">LIMITED TIME</span>
+      <h2 class="fw-bold mt-2">END OF SEASON — UP TO <span class="text-warning">35% OFF</span></h2>
+      <p class="text-white-50 mb-4">Refresh your everyday carry before the new arrivals drop.</p>
+      <a href="#products" class="btn btn-warning btn-lg rounded-pill px-5">Shop the Sale</a>
+    </div>
+  </div>
+</section>
+
+<!--  WHY CHOOSE US  -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge text-bg-warning rounded-pill px-3 py-2 mb-2">OUR CRAFT</span>
+      <h2 class="fw-bold mt-2">Why Choose BagCraft</h2>
+    </div>
+    <div class="row g-4 text-center">
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-gem fs-2 text-warning"></i>
+            <h6 class="mt-3">Premium Materials</h6>
+            <p class="small text-muted mb-0">Full-grain leather and ballistic nylon, sourced responsibly.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-hammer fs-2 text-warning"></i>
+            <h6 class="mt-3">Handcrafted Detail</h6>
+            <p class="small text-muted mb-0">Every stitch checked by our in-house artisans.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-globe fs-2 text-warning"></i>
+            <h6 class="mt-3">Worldwide Shipping</h6>
+            <p class="small text-muted mb-0">Delivered safely to over 40 countries.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-award fs-2 text-warning"></i>
+            <h6 class="mt-3">Trusted Since 2012</h6>
+            <p class="small text-muted mb-0">A decade of craftsmanship and happy customers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMER REVIEWS  -->
+<section class="py-5 bg-light" id="reviews">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge text-bg-warning rounded-pill px-3 py-2 mb-2">TESTIMONIALS</span>
+      <h2 class="fw-bold mt-2">What Our Customers Say</h2>
+    </div>
+
+    <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-lg-7 text-center">
+              <div class="card border-0 shadow-sm p-4">
+                <div class="card-body">
+                  <p class="text-warning fs-4 mb-3">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </p>
+                  <p class="fs-5 fst-italic">"The leather on my tote has aged beautifully. Compliments every time I carry it."</p>
+                  <h6 class="mb-0 mt-3">Sarah Mitchell</h6>
+                  <small class="text-muted">Verified Buyer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-lg-7 text-center">
+              <div class="card border-0 shadow-sm p-4">
+                <div class="card-body">
+                  <p class="text-warning fs-4 mb-3">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </p>
+                  <p class="fs-5 fst-italic">"My backpack survived three years of daily commuting and still looks new."</p>
+                  <h6 class="mb-0 mt-3">David Chen</h6>
+                  <small class="text-muted">Verified Buyer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-lg-7 text-center">
+              <div class="card border-0 shadow-sm p-4">
+                <div class="card-body">
+                  <p class="text-warning fs-4 mb-3">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                  </p>
+                  <p class="fs-5 fst-italic">"The duffel is roomy enough for a week away yet still looks sharp for the office."</p>
+                  <h6 class="mb-0 mt-3">Priya Nair</h6>
+                  <small class="text-muted">Verified Buyer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!--  NEWSLETTER  -->
+<section class="py-5 bg-white" id="newsletter">
+  <div class="container text-center">
+    <h2 class="fw-bold">Join the BagCraft Circle</h2>
+    <p class="text-muted mb-4">Get early access to new drops and members-only offers.</p>
+    <form class="row g-2 justify-content-center" onsubmit="return false;">
+      <div class="col-12 col-md-5">
+        <input type="email" class="form-control form-control-lg rounded-pill" placeholder="Enter your email" required>
+      </div>
+      <div class="col-auto">
+        <button type="submit" class="btn btn-warning btn-lg rounded-pill px-4">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!--  FOOTER  -->
+<footer class="bg-dark text-white pt-5">
+  <div class="container">
+    <div class="row g-4 pb-4">
+      <div class="col-lg-4">
+        <a class="navbar-brand fw-bold fs-4 text-white" href="#home">BAGCRAFT</a>
+        <p class="text-white-50 small mt-3">Handcrafted bags for every journey — built with premium materials and made to last.</p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-pinterest"></i></a>
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="text-warning mb-3">Shop</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#products" class="link-light link-offset-2 link-underline-opacity-0">Backpacks</a></li>
+          <li class="mb-2"><a href="#products" class="link-light link-offset-2 link-underline-opacity-0">Handbags</a></li>
+          <li class="mb-2"><a href="#products" class="link-light link-offset-2 link-underline-opacity-0">Duffel Bags</a></li>
+          <li class="mb-2"><a href="#products" class="link-light link-offset-2 link-underline-opacity-0">Laptop Bags</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="text-warning mb-3">Company</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="link-light link-offset-2 link-underline-opacity-0">About Us</a></li>
+          <li class="mb-2"><a href="#" class="link-light link-offset-2 link-underline-opacity-0">Careers</a></li>
+          <li class="mb-2"><a href="#" class="link-light link-offset-2 link-underline-opacity-0">Press</a></li>
+          <li class="mb-2"><a href="#" class="link-light link-offset-2 link-underline-opacity-0">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="text-warning mb-3">Support</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="link-light link-offset-2 link-underline-opacity-0">Help Center</a></li>
+          <li class="mb-2"><a href="#" class="link-light link-offset-2 link-underline-opacity-0">Track Order</a></li>
+          <li class="mb-2"><a href="#" class="link-light link-offset-2 link-underline-opacity-0">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="text-warning mb-3">Contact</h6>
+        <p class="text-white-50 small mb-2"><i class="bi bi-geo-alt me-2"></i>Portland, OR</p>
+        <p class="text-white-50 small mb-2"><i class="bi bi-envelope me-2"></i>hello@bagcraft.com</p>
+        <p class="text-white-50 small mb-2"><i class="bi bi-telephone me-2"></i>(555) 010-2026</p>
+      </div>
+    </div>
+    <hr class="border-secondary">
+    <div class="text-center py-3">
+      <p class="small text-white-50 mb-0">&copy; 2026 BagCraft. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top (pure Bootstrap utility classes) -->
+<a href="#home" class="btn btn-warning rounded-circle position-fixed bottom-0 end-0 m-4 p-3 shadow d-none d-md-inline-flex align-items-center justify-content-center z-3">
+  <i class="bi bi-arrow-up"></i>
+</a>
+
+<!-- Bootstrap JS Bundle (required for navbar toggler & carousel) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
